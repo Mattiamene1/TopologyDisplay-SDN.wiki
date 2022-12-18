@@ -7,7 +7,7 @@ Univerity of Trento, Softwarized And Virtualized Mobile Networks
 ### Project idea
 Display different layout of networks topology 
 
-### Tools Used
+### VM Configuration
 - Host OS Ubuntu 22.10
 - Download the Comnetsemu package from [here]( https://www.granelli-lab.org/researches/relevant-projects/comnetsemu-labs)
 - Connect locally via ssh, [guide](https://dev.to/developertharun/easy-way-to-ssh-into-virtualbox-machine-any-os-just-x-steps-5d9i) 
