@@ -22,5 +22,5 @@ To provide an interactive display of the topology of an SDN network
 
 ## Multipass
 **Install Multipass**: `sudo snap install multipass`
-- Run `multipass launch 20.04 --name myVM`
-- `multipass shell myVM`
+- Run `multipass launch 20.04 --name Comnetsemu Ubuntu Stand alone`
+- `multipass shell Comnetsemu Ubuntu Stand alone`
