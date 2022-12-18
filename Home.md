@@ -13,7 +13,7 @@ To provide an interactive display of the topology of an SDN network
 - Identify a proper graphical library to enable to display and interact with the network
 - If possible, make it working and updated in realtime
 
-### VM Configuration
+## VM Configuration
 - Host OS Ubuntu 22.10
 - Download the Comnetsemu package from [here]( https://www.granelli-lab.org/researches/relevant-projects/comnetsemu-labs)
 - Connect locally via ssh, [guide](https://dev.to/developertharun/easy-way-to-ssh-into-virtualbox-machine-any-os-just-x-steps-5d9i) 
@@ -21,7 +21,7 @@ To provide an interactive display of the topology of an SDN network
 - Use **username** : comnetsemu, password: **comnetsemu**
 - Rename the Virtualbox VM with **ComnetsemuVM**
 
-## Multipass
+## Building and running comnetsemu using multipass
 **Install Multipass**: `sudo snap install multipass`
 - Run `multipass launch 20.04 --name ComnetsemuVM`
 - `multipass shell ComnetsemuVM`
