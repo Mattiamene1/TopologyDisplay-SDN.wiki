@@ -7,7 +7,7 @@ Univerity of Trento, Softwarized And Virtualized Mobile Networks
 ### Project idea
 Display different layout of networks topology
 
-### GOAL
+### Goal
 To provide an interactive display of the topology of an SDN network
 - Exploit RYU Northbound RestAPI to retrieve the topology-related information
 - Identify a proper graphical library to enable to display and interact with the network
@@ -20,3 +20,7 @@ To provide an interactive display of the topology of an SDN network
 - In local terminal type `ssh -p 3022 comnetsemu@127.0.0.1`
 - Use **username** : comnetsemu, password: **comnetsemu**
 
+## Multipass
+**Install Multipass**: `sudo snap install multipass`
+- Run `multipass launch 20.04 --name myVM`
+- `multipass shell myVM`
