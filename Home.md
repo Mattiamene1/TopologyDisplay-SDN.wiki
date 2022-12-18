@@ -2,7 +2,7 @@
 Univerity of Trento, Softwarized And Virtualized Mobile Networks
 
 ### Student
-- Mattia Meneghin[210561]
+Mattia Meneghin[210561]
 
 ### Project idea
 Display different layout of networks topology
