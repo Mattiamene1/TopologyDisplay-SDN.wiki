@@ -19,8 +19,9 @@ To provide an interactive display of the topology of an SDN network
 - Connect locally via ssh, [guide](https://dev.to/developertharun/easy-way-to-ssh-into-virtualbox-machine-any-os-just-x-steps-5d9i) 
 - In local terminal type `ssh -p 3022 comnetsemu@127.0.0.1`
 - Use **username** : comnetsemu, password: **comnetsemu**
+- Rename the Virtualbox VM with **ComnetsemuVM**
 
 ## Multipass
 **Install Multipass**: `sudo snap install multipass`
-- Run `multipass launch 20.04 --name Comnetsemu Ubuntu Stand alone`
-- `multipass shell Comnetsemu Ubuntu Stand alone`
+- Run `multipass launch 20.04 --name ComnetsemuVM`
+- `multipass shell ComnetsemuVM`
