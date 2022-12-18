@@ -5,7 +5,13 @@ Univerity of Trento, Softwarized And Virtualized Mobile Networks
 - Mattia Meneghin[210561]
 
 ### Project idea
-Display different layout of networks topology 
+Display different layout of networks topology
+
+### GOAL
+To provide an interactive display of the topology of an SDN network
+- Exploit RYU Northbound RestAPI to retrieve the topology-related information
+- Identify a proper graphical library to enable to display and interact with the network
+- If possible, make it working and updated in realtime
 
 ### VM Configuration
 - Host OS Ubuntu 22.10
